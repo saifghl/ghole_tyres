@@ -1,6 +1,6 @@
 import React from 'react';
-import '../css/services.css';
-import '../css/history.css';
+import '../styles/services.css';
+import '../styles/history.css';
 
 const HISTORY_MILESTONES = [
   {

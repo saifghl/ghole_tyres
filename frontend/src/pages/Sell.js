@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import SellForm from '../components/SellForm';
-import '../css/sellSection.css';
+import '../styles/sellSection.css';
 
 export default function Sell({ showToast }) {
   useEffect(() => {
@@ -13,7 +13,6 @@ export default function Sell({ showToast }) {
       <div className="sell-page-hero">
         <div className="container hero-content-wrapper">
           <Link to="/" className="back-link">← Back to Home</Link>
-          {/* <span className="subtitle-badge">TOP VALUATION</span> */}
           <h1>Sell Your Used Tyres</h1>
           <p className="sell-intro">
             Get the best rates for your quality pre-owned tyres. Fill in the specifications below and our technicians will send you an estimated offer.

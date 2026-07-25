@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import '../css/sellSection.css';
+import '../styles/sellSection.css';
 
 export default function BookingForm({ showToast, initialService }) {
   const getMappedService = (serviceName) => {
@@ -39,7 +39,7 @@ export default function BookingForm({ showToast, initialService }) {
     setLoading(true);
 
     try {
-      const response = await fetch('http://localhost:5000/api/book', {
+      const response = await fetch(`${process.env.REACT_APP_API_URL}/api/book`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

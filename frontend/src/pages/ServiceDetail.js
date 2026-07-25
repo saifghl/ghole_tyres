@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import BookingForm from '../components/BookingForm';
-import '../css/serviceDetail.css';
+import '../styles/serviceDetail.css';
 
 const SERVICES_DATA = {
   'tyre-repair': {
@@ -14,7 +14,6 @@ const SERVICES_DATA = {
     benefits: [
       'Chemical-vulcanized internal patch for a lifetime seal',
       'Full safety inspection of the inner tyre lining and sidewall',
-      // 'Accompanying wheel re-balancing included in the service',
       'Compliance with strict national road safety and tyre repair regulations',
       'Cost-effective alternative to purchasing a brand new tyre'
     ],

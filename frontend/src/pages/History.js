@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import BookingForm from '../components/BookingForm';
-import '../css/history.css';
+import '../styles/history.css';
 
 export default function History({ showToast }) {
   useEffect(() => {

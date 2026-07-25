@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+# Ghole Tyres & Services
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A professional web portal for Ghole Tyres — a tyre repair, balancing, alignment, and used tyre trading business located on Mumbai-Goa Highway, Kemburli, Mahad.
 
-## Available Scripts
+## Architecture
 
-In the project directory, you can run:
+- **Frontend**: React (Create React App) → Deployed on **Vercel**
+- **Backend**: Express.js REST API → Deployed on **Render**
 
-### `npm start`
+## Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```
+ghole-tyres/
+├── frontend/        React SPA
+│   ├── public/      Static assets (images, favicon, etc.)
+│   └── src/
+│       ├── components/   Reusable UI components
+│       ├── pages/        Route-level page components
+│       ├── sections/     Homepage section components
+│       └── styles/       CSS stylesheets
+├── backend/         Express API server
+│   ├── config/      Environment and app configuration
+│   ├── controllers/ Request handlers
+│   ├── middleware/   Express middleware (auth, validation, errors)
+│   ├── routes/      API route definitions
+│   └── utils/       Shared utilities
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Getting Started
 
-### `npm test`
+### Prerequisites
+- Node.js 18+
+- npm 9+
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Frontend
 
-### `npm run build`
+```bash
+cd frontend
+cp .env.example .env    # Configure API URL
+npm install
+npm start               # http://localhost:3000
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Backend
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+cd backend
+cp .env.example .env    # Configure environment
+npm install
+npm start               # http://localhost:5000
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## API Endpoints
 
-### `npm run eject`
+| Method | Path          | Description                  |
+|--------|---------------|------------------------------|
+| GET    | /api/health   | Health check                 |
+| POST   | /api/book     | Submit service booking       |
+| POST   | /api/sell     | Submit tyre valuation offer  |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Environment Variables
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Frontend (`frontend/.env`)
+| Variable            | Description          |
+|---------------------|----------------------|
+| `REACT_APP_API_URL` | Backend API base URL |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Backend (`backend/.env`)
+| Variable                 | Description                          |
+|--------------------------|--------------------------------------|
+| `PORT`                   | Server port (default: 5000)          |
+| `CORS_ORIGIN`            | Comma-separated allowed origins      |
+| `TARGET_WHATSAPP_NUMBER` | WhatsApp number for form submissions |

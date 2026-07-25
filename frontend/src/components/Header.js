@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import '../css/header.css';
+import '../styles/header.css';
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -59,13 +59,8 @@ export default function Header() {
           <span></span>
         </button>
 
-
-        {/*-------------------------- navbar -------------------------------*/}
         <nav className={`navbar ${mobileMenuOpen ? 'active' : ''}`}>
           <ul className="nav-list">
-            {/* <li className="nav-item">
-              <Link to="/" className="nav-link" onClick={(e) => handleHashLinkClick(e, '#home')}>Home</Link>
-            </li> */}
 
             <li className="nav-item dropdown">
               <span className="nav-link dropdown-toggle">

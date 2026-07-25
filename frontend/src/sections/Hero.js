@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import '../css/hero.css';
+import '../styles/hero.css';
 
 export default function Hero() {
   return (
