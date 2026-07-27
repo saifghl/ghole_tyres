@@ -1,5 +1,6 @@
 import React, { useState, lazy, Suspense } from 'react';
 import { Routes, Route } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Header';
 import Home from './pages/Home';
 import Footer from './components/Footer';
@@ -42,6 +43,7 @@ function App() {
           onClose={closeToast}
         />
       )}
+      <Analytics />
     </div>
   );
 }
